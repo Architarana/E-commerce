@@ -1,0 +1,26 @@
+[
+  {
+    "Username": "archita",
+    "Email": "archita@gmail.com",
+    "Password": "1"
+  },
+  {
+    "Username": "vansh",
+    "Email": "vanshmehle004@gmail.com",
+    "Password": "$2b$10$sbAGEjabkocQXS9BTxtEEe1jBIwi3t0eavc6hzt5fnrexFG/pzp.m",
+    "resetToken": "e263521fa249db2f8e30d7da09e71e7e2e201857",
+    "tokenCreatedAt": 1755342283629
+  },
+  {
+    "Username": "abc",
+    "Email": "abc@gmail.com",
+    "Password": "$2b$10$sqvc.RcSI5ZmpwF2Zxnog.bIf92xTb9vmTDDqJrwmWmsP6zP2P3sK"
+  },
+  {
+    "Username": "Archita",
+    "Email": "architarana03@gmail.com",
+    "Password": "$2b$10$pYYsaEucFYNmYt9B0q9aA.XgEGmsp5KlQAI2eKNyDsOX9rAY5UX3a",
+    "tokenCreatedAt": 1755343382799,
+    "password": "0011"
+  }
+]

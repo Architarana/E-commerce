@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="/css/cart.css">
+</head>
+<body>
+  <div class="cart-container">
+    <h1>Shopping cart</h1>
+
+    <div class="back-btn">
+      <a href="/products">Back to Products</a>
+    </div>
+
+    <div class="sort">
+      Sort by: <strong>Price</strong> ▼
+    </div>
+
+    <% if (cartItems && cartItems.length > 0) { %>
+      <% cartItems.forEach(item => { %>
+        <div class="cart-item">
+          <img src="<%= item.image %>" alt="<%= item.name %>">
+          <div class="item-details">
+            <h2><%= item.name %></h2>
+          </div>
+          <div class="quantity">
+            <button class="decrease">-</button>
+            <span><%= item.qty %></span>
+            <button class="increase">+</button>
+          </div>
+          <div class="price">
+              ₹<span class="item-total" data-price="<%= item.price %>">
+                <%= item.price * item.qty %>
+              </span>
+          </div>
+          <div class="remove" data-id="<%= item.id %>">
+            🗑
+          </div>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <p>Your cart is empty</p>
+    <% } %>
+
+    <div class="total-container">
+      <h2>Total: ₹<span id="cart-total">0</span></h2>
+    </div>
+
+    <button class="pay-btn">Proceed to Pay</button>
+  </div>
+  <script  src="/js/cart.js"></script>
+</body>
+</html>

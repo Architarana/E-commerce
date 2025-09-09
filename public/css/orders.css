@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background: #0f7c4a;
+  color: #fff;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.account-container {
+  display: flex;
+  margin: 30px auto;
+  max-width: 1100px;
+  gap: 30px;
+}
+
+.sidebar {
+  width: 250px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: #ffc107;
+  color: #000;
+}
+
+.account-details {
+  flex: 1;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+}
+
+.account-details h1 {
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.profile-pic img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.edit-icon {
+  cursor: pointer;
+  color: green;
+}
+
+.form-row {
+  margin-bottom: 15px;
+}
+
+.form-row label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.btn-update {
+  background: #0f7c4a;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-update:hover {
+  background: #0c5d38;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f7c4a;
+  color: white;
+  margin-top: 50px;
+}
+.section { display: none; }
+.section.active { display: block; }
+
+.sidebar li.active {
+  background: #ffc107;
+  color: black;
+}
+.orders-list {
+  list-style: none;
+  padding: 0;
+}
+.orders-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+.upi-input { display: none; }
+

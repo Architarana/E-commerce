@@ -1,0 +1,366 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-weight: bold;
+    color: pink;
+    font-size: 30px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(19, 18, 18);
+    font-size: 20px;
+   transition: transform 0.4s ease, box-shadow 0.4s ease; 
+}
+
+nav a:hover{
+    transform: scale(1.08); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); 
+}
+
+nav a.btn {
+    padding: 6px 12px;
+    border: 1px solid pink;
+    border-radius: 4px;
+    color: pink;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a.btn:hover {
+    background: pink;
+    color: white;
+    transform: scale(4.08);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); 
+}
+
+
+.hero {
+    background: url('https://rare-gallery.com/uploads/posts/739989-Sweets-Cakes-Chocolate-Ice-cream-Plate.jpg') no-repeat center center/contain; 
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;   
+    background-size: 95%; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+
+.overlay {
+    text-align: center;
+    color: white;
+    background: rgba(230, 223, 223, 0.4);
+    padding: 20px;
+    transition: background 0.4s ease-in-out; 
+    width: 500px;
+}
+
+.overlay:hover {
+    background: rgba(156, 150, 150, 0.6); 
+}
+
+.overlay h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+
+}
+#Explore-btn {
+    background: pink;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+}
+
+#Explore-btn:hover {
+    background: pink;
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(75, 54, 54, 0.2);
+}
+p{
+    color: rgb(22, 20, 20);
+}
+.products {
+  text-align: left;   
+  margin-top: 0;
+  padding-top: 30px;    
+  padding-left: 40px;   
+}
+.products h2 {
+  font-size: 24px;
+  font-weight: 700;     
+  margin-bottom: 0;     
+  color: #333;
+}
+.products p {
+  font-size: 15px;
+  font-weight: 300;    
+  margin-top: 4px;
+  color: #555;
+}
+.product-grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+.product-grid::-webkit-scrollbar {
+  display: none;   
+}
+.product-grid {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
+.product-card {
+  min-width: 200px;   
+  flex: 0 0 auto;   
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+}
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.product-card h3 {
+  margin: 10px 0;
+  color: #6d6c6c;
+}
+.product-card p {
+  color: green;
+  font-weight: bold;
+}
+.product-card p {
+  color: green;
+  font-weight: bold;
+}
+.product-card .add{
+    width: 70px;
+    font-size: 20px;
+    color: green;
+    border:1px solid green;
+}
+.product-cards {
+  min-width: 300px;   
+  flex: 0 0 auto;   
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.3s;
+}
+.product-cards:hover {
+  transform: translateY(-5px);
+}
+.product-cards img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.product-cards p{
+    font-size: large;
+    color: green;
+}
+footer {
+  background: #3e2723; 
+  color: #f8ede3; 
+  padding-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+
+.footer-about h3 {
+  color: #ffb347; 
+  margin-bottom: 15px;
+}
+.footer-about p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ffe9d6;
+}
+
+.footer-links h4 {
+  margin-bottom: 10px;
+  color: #ffb347;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links ul li {
+  margin: 8px 0;
+}
+.footer-links ul li a {
+  text-decoration: none;
+  color: #ffe9d6;
+  transition: color 0.3s ease;
+}
+.footer-links ul li a:hover {
+  color: #ffda77;
+}
+
+
+.footer-social h4 {
+  margin-bottom: 10px;
+  color: #ffb347;
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+.social-icons a img {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s ease;
+}
+.social-icons a:hover img {
+  transform: scale(1.2);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid #5d4037;
+  margin-top: 30px;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.9rem;
+  color: #d7ccc8;
+}
+.footer-bottom p {
+  margin: 0;
+}
+.choices {
+  text-align: center;
+  padding: 50px 20px;
+}
+.choices-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.choice-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+.choice-card:hover {
+  transform: scale(1.05);
+}
+.choice-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.choice-card .btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #f04e30;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0,0,0,0.6);
+  transition: all 0.3s ease;
+}
+
+.modal-content {
+  background: #fff;
+  margin: 5% auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 60%;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  animation: slideDown 0.3s ease-out;
+}
+
+#modalImage {
+  width: 50%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#addToCartBtn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+#modalWeight, #modalPrice {
+  font-size: 16px;
+  color: #555;
+  margin: 5px 0;
+}
+
+

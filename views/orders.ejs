@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Account</title>
+  <link rel="stylesheet" href="/css/orders.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Grocery.</div>
+    <nav class="nav">
+      <a href="/firstpage">Home</a>
+      <a href="/product">Shop</a>
+      <a href="/about">About Us</a>
+      <a href="/blogs">Blogs</a>
+    </nav>
+  </header>
+
+  <main class="account-container">
+    <aside class="sidebar">
+      <ul>
+        <li class="active" data-section="info">Personal Information</li>
+        <li data-section="orders">My Orders</li>
+        <li data-section="address">Manage Address</li>
+        <li data-section="payment">Payment Method</li>
+        <li data-section="password">Password Manager</li>
+        <li data-section="logout">Logout</li>
+      </ul>
+    </aside>
+
+    <section class="account-details">
+      <div class="section active" id="info">
+        <h1>Personal Information</h1>
+        <form class="personal-form">
+          <div class="form-row">
+            <label for="firstName">First Name *</label>
+            <input type="text" id="firstName">
+          </div>
+          <div class="form-row">
+            <label for="lastName">Last Name *</label>
+            <input type="text" id="lastName">
+          </div>
+          <div class="form-row">
+            <label for="email">Email *</label>
+            <input type="email" id="email">
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone *</label>
+            <input type="text" id="phone">
+          </div>
+          <div class="form-row">
+            <label for="gender">Gender *</label>
+            <select id="gender">
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-update">Update</button>
+        </form>
+      </div>
+      
+<div class="section" id="orders">
+  <h1>My Orders</h1>
+
+  <% if (orders && orders.length > 0) { %>
+    <ul class="order-list">
+      <% orders.forEach(order => { %>
+        <li class="order-item">
+          <p><b>Order ID:</b> <%= order._id %></p>
+          <p><b>Payment:</b> <%= order.paymentMethod %> (<%= order.paymentStatus %>)</p>
+          <p><b>Status:</b> <%= order.orderStatus %></p>
+          <p><b>Expected Delivery:</b> <%= order.expectedDelivery.toDateString() %></p>
+        </li>
+      <% }) %>
+    </ul>
+  <% } else { %>
+    <p>No orders found.</p>
+  <% } %>
+</div>
+
+
+
+      <div class="section" id="address">
+  <h1>Manage Address</h1>
+  <form class="address-form">
+    <div class="form-row">
+      <label for="houseNo">House No *</label>
+      <input type="text" id="houseNo" placeholder="Enter house no">
+    </div>
+
+    <div class="form-row">
+      <label for="area">Area *</label>
+      <input type="text" id="area" placeholder="Enter area">
+    </div>
+
+    <div class="form-row">
+      <label for="location">Location / Landmark *</label>
+      <input type="text" id="location" placeholder="Enter location or landmark">
+    </div>
+
+    <div class="form-row">
+      <label for="city">City *</label>
+      <input type="text" id="city" placeholder="Enter city">
+    </div>
+
+    <div class="form-row">
+      <label for="pincode">Pincode *</label>
+      <input type="text" id="pincode" placeholder="Enter pincode">
+    </div>
+
+    <button type="submit" class="btn-update">Save Address</button>
+  </form>
+</div>
+
+      <div class="section" id="payment">
+        <h1>Payment Method</h1>
+        <form id="payment-form">
+          <div class="form-row">
+            <input type="radio" id="upi" name="paymentMethod" value="UPI">
+            <label for="upi">UPI</label>
+          </div>
+          <div class="form-row upi-input" id="upiBox">
+            <label for="upiId">Enter UPI ID:</label>
+            <input type="text" id="upiId" placeholder="example@upi">
+          </div>
+
+          <div class="form-row">
+            <input type="radio" id="cod" name="paymentMethod" value="COD">
+            <label for="cod">Cash on Delivery</label>
+          </div>
+          <button type="submit" class="btn-update">Save</button>
+        </form>
+      </div>
+      <div class="section" id="logout">
+        <h1>Logout</h1>
+        <p>Are you sure you want to logout?</p>
+        <button class="btn-update">Yes, Logout</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+<p>© 2025 Cakes & Ice-Creams | All Rights Reserved.</p>
+  </footer>
+ 
+  <script src="js/orders.js"></script>
+  
+</body>
+</html>

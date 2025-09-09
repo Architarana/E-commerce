@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+  <link rel="stylesheet" href="/css/signup.css">
+</head>
+<body>
+  <div class="signup-container">
+    <form id="signup-form" action="/signup" method="POST">
+      <h1 id="signup-heading">Create Account</h1>
+      
+      <label for="name" class="form-label">Name:</label>
+      <input type="text" id="name" name="Username" class="form-input" required>
+    
+
+      <label for="email" class="form-label">Email:</label>
+      <input type="email" id="email" name="Email" class="form-input" required>
+      
+
+      <label for="password" class="form-label">Password:</label>
+      <div class="password-wrapper">
+        <input type="password" id="password" name="Password" class="form-input" required>
+        <span class="toggle-password" onclick="togglePassword()">👁</span>
+      </div>
+
+      <label for="role" class="form-label">Role:</label>
+      <select id="role" name="Role" class="form-input" required>
+        <option value="customer">Customer</option>
+        <option value="admin">Admin</option>
+      </select>
+      
+      <button type="submit" id="signup-button">Create Account</button>
+       <p>Already have an account? <a href="/login">Login here</a></p>
+    </form>
+   
+</div>
+
+  </div>
+
+  <script src="/js/signup.js"></script>
+</body>
+</html>

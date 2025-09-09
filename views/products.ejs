@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakery shop</title>
+  <link rel="stylesheet" href="/css/product.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Cakes And Cookies</div>
+  <nav>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/about">About</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
+      <a href="/signup" class="btn">Signup</a>
+      <a href="/login" class="btn">Login</a>
+      <a href="/cart">🛒[<span id="cart-count">0</span>]</a>
+  </nav>
+</header>
+
+<div class="category-buttons">
+  <button class="filter-btn" data-category="all">All</button>
+  <button class="filter-btn" data-category="cakes">Cakes</button>
+  <button class="filter-btn" data-category="cookies">Cookies</button>
+  <button class="filter-btn" data-category="ice-cream">Ice Cream</button>
+  <button class="filter-btn" data-category="desserts">Desserts</button>
+</div>
+
+<section class="products">
+  <div class="product-grid">
+    <% products.forEach(product => { %>
+      <div class="product-card"
+           data-category="<%= product.category.toLowerCase().replace(/\s+/g, '-') %>"
+           data-id="<%= product._id %>"
+           data-name="<%= product.name %>"
+           data-price="₹<%= product.price %>"
+           data-weight="<%= product.weight || '500g' %>"
+           data-image="<%= product.image %>">
+
+        <img src="<%= product.image %>" alt="<%= product.name %>">
+        <h3><%= product.name %></h3>
+        <div class="product-info">
+          <p>₹<%= product.price %></p>
+          <p><%= product.weight || "500g" %></p>
+          <button class="add">ADD</button>
+        </div>
+        <p class="description"><%= product.description || "No description available" %></p>
+      </div>
+    <% }) %>
+  </div>
+</section>
+
+<script src="/js/products.js"></script>
+</body>
+</html>
