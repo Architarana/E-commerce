@@ -3,6 +3,8 @@ import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import  Router  from './router/index.js';
+import dotenv from 'dotenv';
+dotenv.config();
 
 import mongoose from 'mongoose';
 import { connect } from 'net';
@@ -38,7 +40,7 @@ app.use("/uploads", express.static("uploads"));
 app.use("/", Router);
 
 function init(){
-    const mongoURI= 'mongodb://127.0.0.1:27017/myWebsite';
+    const mongoURI= `${process.env.MONGO_URL}/myWebsite`;
     mongoose.connect(mongoURI)
     .then(()=>{console.log('MongoDB Connected')
     const PORT= 3000;

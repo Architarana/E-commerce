@@ -11,7 +11,7 @@ import { getforgotpage,handleforgotpassword } from '../controller/forgot-passwor
 import { getfirstpage } from '../controller/firstpage.js';
 import { getresetpage, handleresetpassword } from '../controller/reset-password.js';
 import { getproductpage, Saveproducts, deleteproducts, updateproducts} from '../controller/products.js';
-import { isAuthenticated } from '../middleware/auth.js';
+import { isAuthenticated, isAdmin } from '../middleware/auth.js';
 import { getcartpage, addtocart } from '../controller/cart.js';
 import { getcartcount } from '../controller/cart.js';
 import { getorderpage } from '../controller/orders.js';
@@ -38,9 +38,9 @@ router.put("/cart-update/:id", updateCartitem);
 router.get("/orders", getorderpage);
 router.get("/check-personal-details", isAuthenticated, chechPersonalDetails);
 router.get("/check-address", isAuthenticated, checkAddress);
-router.get("/admin", getadminpage);
-router.delete("/api/products/:id", deleteproducts);
-router.put("/api/products/:id", updateproducts);
+router.get("/admin", isAdmin, getadminpage);
+router.delete("/api/products/:id", isAdmin,  deleteproducts);
+router.put("/api/products/:id",isAdmin, updateproducts);
 
 
 router.get("/check-auth", (req,res)=>{
@@ -60,7 +60,7 @@ router.post("/address", handleAddress);
 router.post("/personal-details", saveData);
 router.post("/create-order", isAuthenticated, createOrder);
 router.post("/logout", handlelogout);
-router.post("/api/products", Saveproducts);
+router.post("/api/products",isAdmin, Saveproducts);
 
 
 
